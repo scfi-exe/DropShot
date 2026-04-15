@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DropShot — Screen capture for macOS</title>
+  <meta name="description" content="Screenshots, screen recording, annotation, and video editing in one native macOS app. No Electron, no bloat.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta property="og:title" content="DropShot — Screen capture for macOS">
+  <meta property="og:description" content="Screenshots, screen recording, annotation, and video editing in one native macOS app.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-sans/index.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====== Navigation ====== -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="nav-brand" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+        <span class="nav-dot"></span>
+        DropShot
+      </a>
+      <div class="nav-links">
+        <a href="https://github.com/scfi-exe/DropShot" class="nav-link" target="_blank" rel="noopener">GitHub</a>
+        <a href="#download" class="btn btn-ghost">Download</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== Hero ====== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1 class="hero-title">The screenshot tool your Mac should've come with.</h1>
+      <p class="hero-sub">Capture, annotate, record, and edit &mdash; one native macOS app. No Electron, no bloat, no friction.</p>
+      <a href="https://github.com/scfi-exe/DropShot/releases/tag/v1.0" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 1v10M4 7l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Download for macOS
+      </a>
+      <div class="hero-image">
+        <div class="window-chrome">
+          <span class="window-dot dot-close"></span>
+          <span class="window-dot dot-min"></span>
+          <span class="window-dot dot-max"></span>
+        </div>
+        <div class="window-body">
+          <span class="placeholder-label">App screenshot &mdash; coming soon</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Features ====== -->
+  <section class="features">
+    <div class="container">
+
+      <!-- Screenshot Capture -->
+      <div class="feature reveal">
+        <div class="feature-text">
+          <h2 class="feature-title">Screenshot Capture</h2>
+          <p class="feature-body">Press a hotkey, the screen freezes instantly. Draw a region or grab the full display &mdash; the image lands in your clipboard before you can switch apps.</p>
+          <div class="feature-keys">
+            <kbd>Ctrl+Shift+1</kbd> <span class="key-label">Full screen</span>
+            <kbd>Ctrl+Shift+2</kbd> <span class="key-label">Region select</span>
+          </div>
+        </div>
+        <div class="feature-image">
+          <div class="window-chrome">
+            <span class="window-dot dot-close"></span>
+            <span class="window-dot dot-min"></span>
+            <span class="window-dot dot-max"></span>
+          </div>
+          <div class="window-body">
+            <span class="placeholder-label">Region capture with frozen overlay</span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="feature-divider">
+
+      <!-- Annotation Editor -->
+      <div class="feature feature--reverse reveal">
+        <div class="feature-text">
+          <h2 class="feature-title">Annotation Editor</h2>
+          <p class="feature-body">Mark up screenshots with arrows, shapes, text, and freehand drawing. Select multiple annotations, resize with handles, undo anything. Every tool has a keyboard shortcut.</p>
+          <div class="feature-keys">
+            <kbd>V</kbd> <span class="key-label">Select</span>
+            <kbd>R</kbd> <span class="key-label">Rectangle</span>
+            <kbd>A</kbd> <span class="key-label">Arrow</span>
+            <kbd>T</kbd> <span class="key-label">Text</span>
+            <kbd>P</kbd> <span class="key-label">Pen</span>
+          </div>
+        </div>
+        <div class="feature-image">
+          <div class="window-chrome">
+            <span class="window-dot dot-close"></span>
+            <span class="window-dot dot-min"></span>
+            <span class="window-dot dot-max"></span>
+          </div>
+          <div class="window-body">
+            <span class="placeholder-label">Annotation tools and canvas</span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="feature-divider">
+
+      <!-- Screen Recording -->
+      <div class="feature reveal">
+        <div class="feature-text">
+          <h2 class="feature-title">Screen Recording</h2>
+          <p class="feature-body">Record your full screen, a specific window, or a drawn region. Capture system audio, your microphone, or both. A floating toolbar tracks your time and stays out of the recording.</p>
+          <div class="feature-keys">
+            <kbd>Ctrl+Shift+3</kbd> <span class="key-label">Full screen</span>
+            <kbd>Ctrl+Shift+4</kbd> <span class="key-label">Window</span>
+          </div>
+        </div>
+        <div class="feature-image">
+          <div class="window-chrome">
+            <span class="window-dot dot-close"></span>
+            <span class="window-dot dot-min"></span>
+            <span class="window-dot dot-max"></span>
+          </div>
+          <div class="window-body">
+            <span class="placeholder-label">Recording toolbar and preview</span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="feature-divider">
+
+      <!-- Video Editor -->
+      <div class="feature feature--reverse reveal">
+        <div class="feature-text">
+          <h2 class="feature-title">Video Editor</h2>
+          <p class="feature-body">Trim the ends, cut from the middle, split into segments and drag to reorder. Audio waveform shows exactly where to cut. Export as MP4 when you're done.</p>
+          <div class="feature-keys">
+            <kbd>S</kbd> <span class="key-label">Split</span>
+            <kbd>I</kbd><kbd>O</kbd> <span class="key-label">Trim in/out</span>
+            <kbd>Space</kbd> <span class="key-label">Play</span>
+          </div>
+        </div>
+        <div class="feature-image">
+          <div class="window-chrome">
+            <span class="window-dot dot-close"></span>
+            <span class="window-dot dot-min"></span>
+            <span class="window-dot dot-max"></span>
+          </div>
+          <div class="window-body">
+            <span class="placeholder-label">Timeline with waveform and segments</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== Install ====== -->
+  <section class="install" id="download">
+    <div class="container install-inner">
+      <h2 class="install-title">Get DropShot</h2>
+      <a href="https://github.com/scfi-exe/DropShot/releases/tag/v1.0" class="btn btn-primary btn-large">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 1v10M4 7l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Download for macOS
+      </a>
+      <p class="install-req">Requires macOS 13.0 (Ventura) or later</p>
+
+      <div class="terminal">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="terminal-indicator"></div>
+        </div>
+        <div class="terminal-body">
+          <code class="terminal-command"><span class="terminal-prompt">$</span> brew install --cask dropshot</code>
+          <button class="copy-btn" data-command="brew install --cask dropshot">Copy</button>
+        </div>
+      </div>
+      <p class="install-note">Homebrew cask coming soon</p>
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-credit">Built by Scott</span>
+      <div class="footer-links">
+        <a href="https://github.com/scfi-exe/DropShot" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          GitHub
+        </a>
+        <a href="/docs">Docs</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
