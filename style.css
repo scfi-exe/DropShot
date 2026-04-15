@@ -307,6 +307,20 @@ a:hover {
   padding: 40px;
 }
 
+/* When the window body holds a real screenshot, let the image fill
+   the frame edge-to-edge instead of being centered with padding. */
+.window-body--image {
+  display: block;
+  min-height: 0;
+  padding: 0;
+}
+
+.window-body--image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .placeholder-label {
   font-family: var(--font-display);
   font-size: 0.85rem;
